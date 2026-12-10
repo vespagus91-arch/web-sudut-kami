@@ -763,9 +763,25 @@
 }
 
 .lightbox__media-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
   max-width: 780px;
-  aspect-ratio: 16 / 10;
+}
+
+.lightbox__media-wrap .editorial-media {
+  width: auto;
+  max-width: 100%;
+  max-height: 68dvh;
+}
+
+.lightbox__media-wrap .editorial-media__img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 68dvh;
+  object-fit: contain;
 }
 
 .lightbox__footer {
